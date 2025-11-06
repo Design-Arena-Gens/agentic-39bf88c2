@@ -1,0 +1,27 @@
+Vercel CLI 48.7.1
+The "--name" option is deprecated (https://vercel.link/name-flag)
+Loading scopes…
+Searching for existing projects…
+Auto-detected Project Settings (Next.js):
+- Build Command: next build
+- Development Command: next dev --port $PORT
+- Install Command: `yarn install`, `pnpm install`, `npm install`, or `bun install`
+- Output Directory: Next.js default
+Linked to arcada-agentic-models/agentic-39bf88c2 (created .vercel)
+> Connecting GitHub repository: https://github.com/Design-Arena-Gens/agentic-39bf88c2
+Error: Failed to connect Design-Arena-Gens/agentic-39bf88c2 to project. Make sure there aren't any typos and that you have access to the repository if it's private.
+Deploying arcada-agentic-models/agentic-39bf88c2
+Uploading [--------------------] (0.0B/102.7KB)
+Uploading [======--------------] (33.1KB/102.7KB)
+Uploading [==========----------] (56.1KB/102.7KB)
+Uploading [================----] (82.4KB/102.7KB)
+Uploading [====================] (102.7KB/102.7KB)
+Inspect: https://vercel.com/arcada-agentic-models/agentic-39bf88c2/5nfvCL5bFazXNui9LFxMA6eoK4UG [2s]
+Production: https://agentic-39bf88c2-f2ejyq6dh-arcada-agentic-models.vercel.app [2s]
+https://agentic-39bf88c2-f2ejyq6dh-arcada-agentic-models.vercel.appQueued
+Building
+Completing
+
+Common next commands:
+- `vercel inspect agentic-39bf88c2-f2ejyq6dh-arcada-agentic-models.vercel.app --logs`
+- `vercel redeploy agentic-39bf88c2-f2ejyq6dh-arcada-agentic-models.vercel.app`
